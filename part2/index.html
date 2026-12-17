@@ -93,7 +93,7 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:1.5rem 0 2.
   <p class="sub">السيرة النبوية ومعجزات القرآن الكريم</p>
   <p class="by">تأليف فضيلة الشيخ العلّامة</p>
   <p class="name">أمير اليافعي</p>
-  <div class="stats"><span>٩٥٤ سؤال (والعمل مستمر)</span><span>عشرة أبواب</span><span>٩٥ جولة</span></div>
+  <div class="stats"><span>٩٧٢ سؤال (والعمل مستمر)</span><span>عشرة أبواب</span><span>٩٧ جولة</span></div>
  </div>
 </header>
 
@@ -147,7 +147,7 @@ function roundsView(){
  const P=`<div class="box"><b class="lbl">نظام النقاط</b><div class="pts">${Object.keys(DN).map(k=>`<span class="chip d-${k}">${DN[k]}: ${ar(PTS[k])}</span>`).join('')}</div>
 تُحتسب النقاط للإجابة الصحيحة فقط، ولا خصم على الخطأ. ٣٠ ثانية للمتوسط والصعب، و٤٥ ثانية للصعب جدًا والنخبوي.
 <ul><li>ثلاث جولات في كل ليلة، والجولات الأخيرة للمنافسات النهائية وكسر التعادل.</li></ul></div>`;
- main.innerHTML=shead('','جولات المسابقة','٩٥ جولة، في كل جولة عشرة أسئلة من أبواب مختلفة')+P+
+ main.innerHTML=shead('','جولات المسابقة','٩٧ جولة، في كل جولة عشرة أسئلة من أبواب مختلفة')+P+
   `<div class="rounds">${R.map(r=>`<button data-r="${r.r}"><b>الجولة ${ar(r.r)}</b><span>${esc(ar(r.u))} · ${ar(r.s.reduce((a,s)=>a+PTS[by[s].d],0))} نقطة</span></button>`).join('')}</div>`;
  main.querySelector('.rounds').onclick=e=>{const b=e.target.closest('button');if(b)location.hash='r'+b.dataset.r};
 }
